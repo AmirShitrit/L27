@@ -1,0 +1,5 @@
+numpy>=2.0.0
+keras>=3.0.0
+tensorflow>=2.20.0
+matplotlib>=3.10.0
+networkx>=3.6.0
